@@ -1,0 +1,23 @@
+# Python environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environment and temporary files
+.env
+*.log
+.DS_Store
+~$*.docx
+
+# Ignore PDF and PowerPoint files
+*.pdf
+*.pptx
+
+
+# Preserve old Git history locally
+.git_old_history/
+
+# Keep presentation-generation script local
+build_faculty_presentation.py
