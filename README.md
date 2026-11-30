@@ -1,3 +1,12 @@
+<escape>## 🌐 Live Dashboard
+
+**Explore the deployed dashboard here:**
+
+[Hotel Booking Cancellation & Demand Dashboard](https://hotel-booking-cancellation-demanddashboard-xatlwddi9y5qynqkaoc.streamlit.app/)
+
+---
+</escape>
+
 # Hotel Booking Cancellation & Demand Analysis Dashboard
 
 ## 1. Project Overview
